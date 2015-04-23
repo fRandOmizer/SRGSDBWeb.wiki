@@ -7,12 +7,12 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 
 ## 1 kontrolní bod
 (Termín: 27. dubna 2015)
-* vytvorený GH
-* aspoň jeden commit zdrojových kódov v GH 
-* prvá verzia wiki stránok
-* role riešiteľov na wiki
-* všetci riešitelia na GH ako vyvojári 
-* pridať na GH: https://github.com/tpitner, https://github.com/ludekbartek, https://github.com/rambousek
+* vytvorený GH - Richard - Done
+* aspoň jeden commit zdrojových kódov v GH - Tomáš
+* prvá verzia wiki stránok - Richard - Done
+* role riešiteľov na wiki - Richard 
+* všetci riešitelia na GH ako vyvojári  - Richard 
+* pridať na GH: https://github.com/tpitner, https://github.com/ludekbartek, https://github.com/rambousek - Richard - Done
 
 ## 2 kontrolní bod
 (Termín: 11. května 2015)
