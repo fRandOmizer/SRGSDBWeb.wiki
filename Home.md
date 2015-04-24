@@ -14,9 +14,13 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 * Maroš Surový, učo 409849
 
 ## Role
-Web + Rest API : Tomáš, Maroš
-XML databáza + SRGS : Svetlana, Richard
-Organizacia : Richard
+* Web + Rest API : Tomáš, Maroš
+* XML databáza + SRGS : Svetlana, Richard
+* Organizacia : Richard
+
+## Linky
+* [FB skupina](https://www.facebook.com/groups/818604184890799/)
+* [Trello](https://trello.com/b/KjSXauQa/pb138-project)
 
 ## 1 kontrolní bod
 (Termín: 27. dubna 2015)
