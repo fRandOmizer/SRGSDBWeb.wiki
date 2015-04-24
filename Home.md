@@ -34,7 +34,7 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 ## 2 kontrolní bod
 (Termín: 11. května 2015)
 * základní návrh aplikácie 
-* byť zdokumentovaná
+* byť zdokumentovaná - Richard
 * zverejnený na www stránkach projektu (https://pages.github.com/)
 
 ## Finalizace vývoja
