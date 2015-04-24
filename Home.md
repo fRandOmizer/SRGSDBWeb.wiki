@@ -25,10 +25,10 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 ## 1 kontrolní bod
 (Termín: 27. dubna 2015)
 * vytvorený GH - Richard - Done
-* aspoň jeden commit zdrojových kódov v GH - Tomáš
+* aspoň jeden commit zdrojových kódov v GH - Tomáš - Done
 * prvá verzia wiki stránok - Richard - Done
 * role riešiteľov na wiki  - Richard - Done
-* všetci riešitelia na GH ako vyvojári - Richard 
+* všetci riešitelia na GH ako vyvojári - Richard - Done
 * pridať na GH: https://github.com/tpitner, https://github.com/ludekbartek, https://github.com/rambousek         - Richard - Done
 
 ## 2 kontrolní bod
