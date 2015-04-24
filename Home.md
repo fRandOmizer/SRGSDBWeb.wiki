@@ -27,14 +27,14 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 * vytvorený GH - Richard - Done
 * aspoň jeden commit zdrojových kódov v GH - Tomáš
 * prvá verzia wiki stránok - Richard - Done
-* role riešiteľov na wiki  - Richard 
+* role riešiteľov na wiki  - Richard - Done
 * všetci riešitelia na GH ako vyvojári - Richard 
 * pridať na GH: https://github.com/tpitner, https://github.com/ludekbartek, https://github.com/rambousek         - Richard - Done
 
 ## 2 kontrolní bod
 (Termín: 11. května 2015)
 * základní návrh aplikácie 
-* byť zdokumentovaní
+* byť zdokumentovaná
 * zverejnený na www stránkach projektu (https://pages.github.com/)
 
 ## Finalizace vývoja
