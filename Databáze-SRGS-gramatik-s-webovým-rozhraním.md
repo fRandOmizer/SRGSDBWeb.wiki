@@ -12,7 +12,7 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 
 ## Teoria
 
-### XML databaze
+# XML databaze
 
 [Navod 1](http://exist-db.org/exist/apps/doc/devguide_xmldb.xml)
 [Navod 2](http://cdi.uvm.edu/exist/devguide_xmldb.xml)
