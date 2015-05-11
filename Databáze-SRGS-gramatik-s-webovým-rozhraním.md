@@ -30,10 +30,10 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 * [Tutorial + Konfiguracia](http://crunchify.com/how-to-build-restful-service-with-java-using-jax-rs-and-jersey/)
 
 # Riešitelia
-* Bc. Richard Záň, učo 396380
-* Tomáš Oravec, učo 410329
-* Svetlana Viktória Stuchlá, učo 409977
-* Maroš Surový, učo 409849
+* Bc. Richard Záň, učo 396380 @fRandOmizer
+* Tomáš Oravec, učo 410329 @xOravec4
+* Svetlana Viktória Stuchlá, učo 409977 @svvi
+* Maroš Surový, učo 409849 @Sharksyk
 
 ## Role
 * Web + Rest API : Tomáš, Maroš
