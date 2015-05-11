@@ -10,6 +10,24 @@ Studenti navrhnou a implementují webovou aplikaci, která bude umožnovat sprá
 
 Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 
+## Teoria
+
+### XML databaze
+
+[Navod 1](http://exist-db.org/exist/apps/doc/devguide_xmldb.xml)
+[Navod 2](http://cdi.uvm.edu/exist/devguide_xmldb.xml)
+
+### XML databaze
+
+[Teoria](http://www.w3.org/TR/speech-grammar/)
+[Teoria wiki](http://en.wikipedia.org/wiki/Speech_Recognition_Grammar_Specification)
+[Jednotlive elementy gramatiky](https://msdn.microsoft.com/en-us/library/office/hh361653(v=office.14).aspx)
+
+### REST Api
+
+[Wiki](http://en.wikipedia.org/wiki/Java_API_for_RESTful_Web_Services)
+[Tutorial](http://rest.elkstein.org/2008/02/using-rest-in-java.html)
+[Tutorial + Konfiguracia](http://crunchify.com/how-to-build-restful-service-with-java-using-jax-rs-and-jersey/)
 ## Riešitelia
 * Bc. Richard Záň, učo 396380
 * Tomáš Oravec, učo 410329
@@ -36,9 +54,9 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 
 ## 2 kontrolní bod
 (Termín: 11. května 2015)
-* základní návrh aplikácie 
-* byť zdokumentovaná - Richard
-* zverejnený na www stránkach projektu (https://pages.github.com/)
+* základní návrh aplikácie - Tomas - Done
+* byť zdokumentovaná - Tomas - Done
+* zverejnený na www stránkach projektu (https://pages.github.com/) - Richard - Done
 
 ## Finalizace vývoja
 (Termín pro splnění těchto podmínek je 72 hodin před obhajobou projektu.)
