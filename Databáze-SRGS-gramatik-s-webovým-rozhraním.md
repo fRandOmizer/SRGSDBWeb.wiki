@@ -1,7 +1,7 @@
 ## Stránka projektu
 [Editing Databáze SRGS gramatik s webovým rozhraním](http://frandomizer.github.io/SRGSDBWeb/)
 
-## Zadanie
+# Zadanie
 Studenti navrhnou a implementují webovou aplikaci, která bude umožnovat správu gramatik ve formátu SRGS a bude přístupná pomocí webového rozhraní a REST API. Data budou uložena v nativní XML databázi. Aplikace bude umožňovat:
 
 * přídání gramatiky,
@@ -10,9 +10,9 @@ Studenti navrhnou a implementují webovou aplikaci, která bude umožnovat sprá
 
 Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 
-## Teoria
+# Teoria
 
-# XML databaze
+### XML databaze
 
 [Navod 1](http://exist-db.org/exist/apps/doc/devguide_xmldb.xml)
 [Navod 2](http://cdi.uvm.edu/exist/devguide_xmldb.xml)
@@ -28,7 +28,8 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 [Wiki](http://en.wikipedia.org/wiki/Java_API_for_RESTful_Web_Services)
 [Tutorial](http://rest.elkstein.org/2008/02/using-rest-in-java.html)
 [Tutorial + Konfiguracia](http://crunchify.com/how-to-build-restful-service-with-java-using-jax-rs-and-jersey/)
-## Riešitelia
+
+# Riešitelia
 * Bc. Richard Záň, učo 396380
 * Tomáš Oravec, učo 410329
 * Svetlana Viktória Stuchlá, učo 409977
@@ -39,9 +40,11 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 * XML databáza + SRGS : Svetlana, Richard
 * Organizacia : Richard
 
-## Linky
+# Linky
 * [FB skupina](https://www.facebook.com/groups/818604184890799/)
 * [Trello](https://trello.com/b/KjSXauQa/pb138-project)
+
+# Harmonogram 
 
 ## 1 kontrolní bod
 (Termín: 27. dubna 2015)
