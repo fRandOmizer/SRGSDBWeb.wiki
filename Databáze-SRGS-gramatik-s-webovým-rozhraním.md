@@ -25,9 +25,9 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 
 ### REST Api
 
-[Wiki](http://en.wikipedia.org/wiki/Java_API_for_RESTful_Web_Services)
-[Tutorial](http://rest.elkstein.org/2008/02/using-rest-in-java.html)
-[Tutorial + Konfiguracia](http://crunchify.com/how-to-build-restful-service-with-java-using-jax-rs-and-jersey/)
+* [Wiki](http://en.wikipedia.org/wiki/Java_API_for_RESTful_Web_Services)
+* [Tutorial](http://rest.elkstein.org/2008/02/using-rest-in-java.html)
+* [Tutorial + Konfiguracia](http://crunchify.com/how-to-build-restful-service-with-java-using-jax-rs-and-jersey/)
 
 # Riešitelia
 * Bc. Richard Záň, učo 396380
