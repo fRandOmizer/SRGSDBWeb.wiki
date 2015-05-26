@@ -17,8 +17,9 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 * [Navod 1](http://exist-db.org/exist/apps/doc/devguide_xmldb.xml)
 * [Navod 2](http://cdi.uvm.edu/exist/devguide_xmldb.xml)
 
-### XML databaze
+### XML grammar
 
+* [Specifikacia](http://www.w3.org/Voice/)
 * [Teoria](http://www.w3.org/TR/speech-grammar/)
 * [Teoria wiki](http://en.wikipedia.org/wiki/Speech_Recognition_Grammar_Specification)
 * [Jednotlive elementy gramatiky](https://msdn.microsoft.com/en-us/library/office/hh361653(v=office.14).aspx)
