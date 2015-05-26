@@ -30,6 +30,10 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 * [Tutorial](http://rest.elkstein.org/2008/02/using-rest-in-java.html)
 * [Tutorial + Konfiguracia](http://crunchify.com/how-to-build-restful-service-with-java-using-jax-rs-and-jersey/)
 
+## UML diagrami
+
+* ![USE CASE Diagram](https://raw.githubusercontent.com/fRandOmizer/SRGSDBWeb/f878d3cf8bf1c3ff62acd8ba907a4d15bf55788a/UML%20Diagrams/UseCaseDiagram.png)
+
 # Riešitelia
 * Bc. Richard Záň, učo 396380 @fRandOmizer
 * Tomáš Oravec, učo 410329 @xOravec4
