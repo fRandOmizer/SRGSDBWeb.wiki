@@ -32,11 +32,9 @@ Pro dohodu na přesném znění zadání kontaktujte autora zadání.
 
 ## UML diagrami
 
-* USE CASE Diagram
-![USE CASE Diagram](https://github.com/fRandOmizer/SRGSDBWeb/blob/master/UML%20Diagrams/SRGSUseCase.jpg)
+* USE CASE Diagram ![USE CASE Diagram](https://github.com/fRandOmizer/SRGSDBWeb/blob/master/UML%20Diagrams/SRGSUseCase.jpg)
 
-* Class diagram
-![Class diagram](https://github.com/fRandOmizer/SRGSDBWeb/blob/master/UML%20Diagrams/SRGSclass.jpg)
+* Class diagram ![Class diagram](https://github.com/fRandOmizer/SRGSDBWeb/blob/master/UML%20Diagrams/SRGSclass.jpg)
 
 # Riešitelia
 * Bc. Richard Záň, učo 396380 @fRandOmizer
